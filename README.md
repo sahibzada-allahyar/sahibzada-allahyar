@@ -21,7 +21,7 @@ Theoretical Physics @ **Cambridge University**,
 - **Proof of a breakthrough in the P vs NP Millennium Prize Problem** that eluded top mathematicians and computer scientists for 55 years. [Announcement](https://x.com/singularity_bly/status/2117371996325482515).
 - **Breakthrough on the Twin Prime Conjecture** and an improvement on a result worked on by Terence Tao, Fields Medalist James Maynard, OpenAI etc. [Announcement](https://x.com/singularity_bly/status/2124291463101981164).
 - **Hold the record for the smallest prime gaps proven to occur infinitely often.** Previous record holders include **Terence Tao, Fields Medalist and Oxford Professor James Maynard, and OpenAI**. This is the leading work on the Twin Prime Conjecture. [Paper](https://hexagonmath.org/abs/2612.00427).
-- **Trained a Frontier Model (GLiDE)** that beat Frontier Models from OpenAI, Google DeepMind, and Microsoft Research according to independent evaluations by Artificial Analysis and Hugging Face on hidden benchmarks. [Screenshot](https://raw.githubusercontent.com/sahibzada-allahyar/sahibzada-allahyar.github.io/main/images/artificial-analysis.webp).
+- **Trained a Frontier Model (GLiDE)** that beat Frontier Models from OpenAI, Google DeepMind, and Microsoft Research according to independent evaluations by Artificial Analysis and Hugging Face on hidden benchmarks ([reference](https://raw.githubusercontent.com/sahibzada-allahyar/sahibzada-allahyar.github.io/main/images/artificial-analysis.webp)).
 - **Achieved highest score in the world** on the theoretical physics entrance exam (GRE Physics, 100% raw score, 990/990 scaled score). September 2025.
 - **Gold in the British Mathematical Olympiad** (BMO)
 - **Queens' College, Cambridge University Scholarship**
