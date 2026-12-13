@@ -33,6 +33,9 @@ Theoretical Physics @ **Cambridge University**,
 
 **Trained multiple frontier models that beat Frontier Models from OpenAI, Google DeepMind, and Microsoft Research on Artificial Analysis.** Independently evaluated on hidden benchmarks by the most trusted benchmarking authority in AI, Artificial Analysis. [How to Train a SOTA Frontier Decision Model](https://fastino.ai/blog/training-glide-sota-decision-model).
 
+<img width="100%" src="https://raw.githubusercontent.com/sahibzada-allahyar/sahibzada-allahyar.github.io/main/images/artificial-analysis-decision-index.jpg" alt="Artificial Analysis Decision Index: GLiDE first with 79, ahead of SubQ (77), Jev 1.14 (66), Gemini Decision 1 (66) and GPT-6 Luna (60)."/>
+<sub>Artificial Analysis is the holy grail of AI research: the pinnacle of achievement for an AI researcher is to train a model that ranks number one on Artificial Analysis. Encircled in green is ours (GLiDE, 79). Those in red are the top frontier labs (OpenAI, Google DeepMind, etc.). Evaluated independently on hidden benchmarks by Artificial Analysis.</sub>
+
 <table>
 <tr>
 <td valign="top" width="260"><img src="https://raw.githubusercontent.com/sahibzada-allahyar/sahibzada-allahyar.github.io/main/images/artificial-analysis.webp" alt="Artificial Analysis Decision Index: GLiDE v1.2 scores 73, ahead of Gemini Decision 1 (66), Microsoft Decision-1 (62) and GPT-6 Luna (60)."/><br/><sub>Screenshot of the official post from Artificial Analysis.</sub></td>
