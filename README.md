@@ -46,6 +46,7 @@ Theoretical Physics @ **Cambridge University**,
 
 ## Publications
 
+- [GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers](https://arxiv.org/abs/2611.26509). Sahibzada Allahyar, Julia White, Dhruv Atreja, George Hurn-Maloney and Urchade Zaratiana. arXiv:2611.26509.
 - [arXiv:2610.02762](https://arxiv.org/abs/2610.02762)
 - [Infinitely many small prime gaps of 180 or less](https://doi.org/10.5281/zenodo.24430219). Sahibzada Allahyar and Theodoros Yianni. Zenodo preprint, with a Lean 4 verification ([paper, proof and checks](https://github.com/sahibzada-allahyar/math/tree/main/preprint/prime-gaps-180)).
 - [The first lower bound improvement on the unrestricted circuit complexity of 3-SAT. A step towards P ≠ NP](https://zenodo.org/records/23925452). Theodoros Yianni and Sahibzada Allahyar (equal first authors). Zenodo preprint, with Lean proofs ([proof packages](https://github.com/sahibzada-allahyar/math/tree/main/lean)).
