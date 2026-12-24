@@ -21,6 +21,7 @@ Theoretical Physics @ **Cambridge University**,
 - **Proof of a breakthrough in the P vs NP Millennium Prize Problem** that eluded top mathematicians and computer scientists for 55 years. [Announcement](https://x.com/singularity_bly/status/2117371996325482515).
 - **Breakthrough on the Twin Prime Conjecture** and an improvement on a result worked on by Terence Tao, Fields Medalist James Maynard, OpenAI etc. [Announcement](https://x.com/singularity_bly/status/2124291463101981164).
 - **Hold the record for the smallest prime gaps proven to occur infinitely often.** Previous record holders include **Terence Tao, Fields Medalist and Oxford Professor James Maynard, and OpenAI**. This is the leading work on the Twin Prime Conjecture. [Paper](https://hexagonmath.org/abs/2612.00427).
+- **Mentioned in the Wolfram Mathematics Encyclopaedia** for my contributions to the Twin Prime Conjecture. [Link](https://mathworld.wolfram.com/BoundedGapsBetweenPrimes.html).
 - **Trained a Frontier Model (GLiDE)** that beat Frontier Models from **OpenAI** and **Google DeepMind** according to **independent evaluations** by **Artificial Analysis** and Hugging Face on **hidden benchmarks** ([reference](https://raw.githubusercontent.com/sahibzada-allahyar/sahibzada-allahyar.github.io/main/images/artificial-analysis-decision-index.jpg)).
 - **Achieved highest score in the world** on the theoretical physics entrance exam (GRE Physics, 100% raw score, 990/990 scaled score). September 2025.
 - **Gold in the British Mathematical Olympiad** (BMO)
@@ -46,10 +47,16 @@ Theoretical Physics @ **Cambridge University**,
 
 ## Publications
 
+- [The first lower bound improvement on the unrestricted circuit complexity of 3-SAT. A step towards P ≠ NP](https://arxiv.org/abs/2611.30887). Theodoros Yianni and Sahibzada Allahyar (equal first authors). arXiv:2611.30887, also on [Zenodo](https://zenodo.org/records/23925452), with Lean proofs ([proof packages](https://github.com/sahibzada-allahyar/math/tree/main/lean)).
+- [Infinitely many small prime gaps of 180 or less](https://hexagonmath.org/abs/2612.00427). Sahibzada Allahyar and Theodoros Yianni. Hexagon preprint, also on [Zenodo](https://doi.org/10.5281/zenodo.24430219), with a Lean 4 verification ([paper, proof and checks](https://github.com/sahibzada-allahyar/math/tree/main/preprint/prime-gaps-180)).
 - [GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers](https://arxiv.org/abs/2611.26509). Sahibzada Allahyar, Julia White, Dhruv Atreja, George Hurn-Maloney and Urchade Zaratiana. arXiv:2611.26509.
-- [arXiv:2610.02762](https://arxiv.org/abs/2610.02762)
-- [Infinitely many small prime gaps of 180 or less](https://doi.org/10.5281/zenodo.24430219). Sahibzada Allahyar and Theodoros Yianni. Zenodo preprint, with a Lean 4 verification ([paper, proof and checks](https://github.com/sahibzada-allahyar/math/tree/main/preprint/prime-gaps-180)).
-- [The first lower bound improvement on the unrestricted circuit complexity of 3-SAT. A step towards P ≠ NP](https://zenodo.org/records/23925452). Theodoros Yianni and Sahibzada Allahyar (equal first authors). Zenodo preprint, with Lean proofs ([proof packages](https://github.com/sahibzada-allahyar/math/tree/main/lean)).
+- [The Generalized Riemann Hypothesis for Langlands–Tunnell Maass Forms and Their GL(3) and GL(4) Lifts](https://hexagonmath.org/abs/2612.01697). Sahibzada Allahyar. Hexagon preprint.
+- [Generalized Fermat’s Last Theorem over Number Fields: An Unconditional Criterion via a Class Group and an Obstruction Polynomial](https://hexagonmath.org/abs/2612.05037). Sahibzada Allahyar. Hexagon preprint, also on [Zenodo](https://doi.org/10.5281/zenodo.25462163).
+- [No Landau–Siegel Zeros for Dedekind Zeta Functions and the Effective Brauer–Siegel Theorem for Number Fields](https://github.com/sahibzada-allahyar/math/blob/main/preprint/no-siegel-zeros/no_siegel_zeros_effective_brauer_siegel.pdf). Sahibzada Allahyar. Preprint.
+- [A finite-exceptional Fourier bound for four-cycles of rank-three Kloosterman correlations](https://doi.org/10.5281/zenodo.24430590). Sahibzada Allahyar. Zenodo preprint.
+- [Odlyzko Discriminant Bounds, Finite Class Field Towers, and Bach’s Class Group Theorem for Totally Real and CM Number Fields](https://github.com/sahibzada-allahyar/math/blob/main/preprint/odlyzko-towers/odlyzko_discriminant_bounds_class_field_towers.pdf). Sahibzada Allahyar. Preprint.
+- [Dynamic LLM Routers are Often Misguided](https://arxiv.org/abs/2610.02762). Sam Wang, Julia White, Sahibzada Allahyar, Dhruv Atreja, Urchade Zaratiana and Kelton Zhang. arXiv:2610.02762.
+- [A local asymptotic minimax bound for evidence estimation from ideal nested sampling runs](https://doi.org/10.21203/rs.3.rs-11775906/v1). Sahibzada Allahyar. Research Square preprint.
 - [From theta lifts to zeta zeros](https://github.com/sahibzada-allahyar/math/blob/main/preprint/alpoge-riemann/reconstruction.pdf). Sahibzada Allahyar. Expository manuscript on Levent Alpöge's announced argument for the Riemann hypothesis.
 - 4 other publications pending peer review in tier 1 journals.
 
