@@ -38,7 +38,7 @@
 <sub>Artificial Analysis is the holy grail of AI research: the pinnacle of achievement for an AI researcher is to train a model that ranks number one on Artificial Analysis. Encircled in green is ours (GLiDE, 79) and Google DeepMind's frontier model. Evaluated independently on hidden benchmarks by Artificial Analysis.</sub>
 
 <img width="100%" src="https://raw.githubusercontent.com/sahibzada-allahyar/sahibzada-allahyar.github.io/main/images/artificial-analysis-decision-index.jpg" alt="Artificial Analysis Decision Index: GLiDE first with 79, ahead of SubQ (77), Jev 1.14 (66), Gemini Decision 1 (66) and GPT-6 Luna (60)."/>
-<sub>Artificial Analysis is the holy grail of AI research: the pinnacle of achievement for an AI researcher is to train a model that ranks number one on Artificial Analysis. Encircled in green is ours (GLiDE, 79). Those in red are the top frontier labs (OpenAI, Google DeepMind, etc.). Evaluated independently on hidden benchmarks by Artificial Analysis.</sub>
+<sub>Encircled in green is ours (GLiDE, 79). Those in red are the top frontier labs (OpenAI, Google DeepMind, etc.). Evaluated independently on hidden benchmarks by Artificial Analysis.</sub>
 
 <table>
 <tr>
