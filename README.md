@@ -5,9 +5,8 @@
 </p>
 
 **Researching Artificial Superintelligence**  
-**Distinguished Research Scientist at Fastino Labs**, (backed by Khosla Ventures and Microsoft Ventures.)  
-Theoretical Physics @ **Cambridge University**,  
-**3,200+ Stars on GitHub** on projects related to Recursive self-improvement, formal verification and SOTA Frontier Model Training.
+**Distinguished Research Scientist, Fastino Labs** (backed by Khosla Ventures and Microsoft Ventures)  
+**Theoretical Physics, Cambridge University** · **3,200+ GitHub stars**
 
 **[Subscribe to my Substack →](https://substack.com/@singularityresearchlabs)**
 
@@ -33,7 +32,10 @@ Theoretical Physics @ **Cambridge University**,
 
 **Creator of the Fastino GLiDE decision model.**
 
-**Trained multiple frontier models that beat Frontier Models from OpenAI, Google DeepMind, and Microsoft Research on Artificial Analysis.** Independently evaluated on hidden benchmarks by the most trusted benchmarking authority in AI, Artificial Analysis. [How to Train a SOTA Frontier Decision Model](https://fastino.ai/blog/training-glide-sota-decision-model).
+**Trained multiple frontier models that beat Frontier Models from OpenAI, Google DeepMind, and Microsoft Research on Artificial Analysis.** Independently evaluated on hidden benchmarks by the most trusted benchmarking authority in AI, Artificial Analysis. [Read the GLiDE paper on arXiv](https://arxiv.org/abs/2611.26509).
+
+<img width="100%" src="https://raw.githubusercontent.com/sahibzada-allahyar/sahibzada-allahyar.github.io/main/images/artificial-analysis-decision-index-v1-3.jpg" alt="Artificial Analysis Decision Index: GLiDE v1.3 first with 79, just ahead of Google's Gemini Decision 2 (79), with Microsoft-Decision-1.1 (68) and GPT-6 Luna (60) further back."/>
+<sub>Latest result: our GLiDE v1.3 ranks number one, just ahead of Google’s new Gemini Decision 2 (both round to 79). Evaluated independently on hidden benchmarks by Artificial Analysis.</sub>
 
 <img width="100%" src="https://raw.githubusercontent.com/sahibzada-allahyar/sahibzada-allahyar.github.io/main/images/artificial-analysis-decision-index.jpg" alt="Artificial Analysis Decision Index: GLiDE first with 79, ahead of SubQ (77), Jev 1.14 (66), Gemini Decision 1 (66) and GPT-6 Luna (60)."/>
 <sub>Artificial Analysis is the holy grail of AI research: the pinnacle of achievement for an AI researcher is to train a model that ranks number one on Artificial Analysis. Encircled in green is ours (GLiDE, 79). Those in red are the top frontier labs (OpenAI, Google DeepMind, etc.). Evaluated independently on hidden benchmarks by Artificial Analysis.</sub>
